@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 import 'package:lab10/Widgets/PreviewScreen.dart';
 
@@ -8,7 +7,6 @@ class FirstScreen extends StatefulWidget {
   @override
   State<FirstScreen> createState() => _FirstScreenState();
 }
-
 
 class _FirstScreenState extends State<FirstScreen> {
 
@@ -86,6 +84,10 @@ class _FirstScreenState extends State<FirstScreen> {
       body: Padding(
         padding: const EdgeInsets.all(20.0),
         child: Column(
+
+          mainAxisAlignment: MainAxisAlignment.center,
+
+
           crossAxisAlignment: CrossAxisAlignment.start,
           children: <Widget>[
             const Text('Text:'),
